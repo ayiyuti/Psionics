@@ -23,3 +23,9 @@ run
 
 # Files from Forge MDK
 forge*changelog.txt
+
+# build deps & scratch (not for distribution)
+/tmpview/
+/local_maven/
+/libs/
+/mdk.zip
