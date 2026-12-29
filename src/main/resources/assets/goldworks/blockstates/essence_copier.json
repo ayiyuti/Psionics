@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "has_template=false": { "model": "goldworks:block/essence_copier" },
+    "has_template=true": { "model": "goldworks:block/essence_copier_with_template" }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Emitters & Relays",
+  "icon": "goldworks:spell_emitter",
+  "category": "goldworks:spell",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_emitter",
+      "title": "Spell Emitter",
+      "text": "Fires once toward its facing on a redstone signal. Load with a spell round or gun (single slot), charge with a charged slate, sneak-empty-hand to remove, empty-hand to check status. The advanced version stores 30000 energy (10x base)."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_relay",
+      "title": "Spell Relay",
+      "text": "Catches an emitter's beam and re-fires toward its bound target (or facing), chainable up to 8. The multi-phase relay binds up to 5 targets and beams them all at once."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_amplifier",
+      "title": "Spell Amplifier",
+      "text": "Right-click to socket into an emitter (up to 3): each adds +8 range and -10% energy cost. Sneak with a crystal to remove."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spell_emitter",
+      "title": "Crafting"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spell_relay",
+      "title": "Crafting"
+    }
+  ]
+}

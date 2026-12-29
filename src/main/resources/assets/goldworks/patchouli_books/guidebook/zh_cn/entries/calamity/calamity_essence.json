@@ -1,0 +1,18 @@
+{
+  "name": "灵灾精魄",
+  "icon": "goldworks:calamity_essence",
+  "category": "goldworks:calamity",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:calamity_essence",
+      "title": "灵灾精魄",
+      "text": "灵灾期间刷出的灵系怪物身上缠着躁动的灵气（脚下有暗红标记），死亡时必掉 1 张灵灾精魄——普通精魄照旧有 25% 概率掉落。"
+    },
+    {
+      "type": "text",
+      "text": "灵灾精魄是高纯度的灵能燃料：灵能信标烧 1 张可运转 15 分钟，是普通精魄的 3 倍。它无法作为复制阵的模板，是纯粹的材料。"
+    }
+  ]
+}

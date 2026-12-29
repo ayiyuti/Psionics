@@ -1,0 +1,4 @@
+{
+  "loader": "dynamictrees:branch",
+  "textures": { "bark": "goldworks:block/stripped_spirit_log", "rings": "goldworks:block/stripped_spirit_log_top" }
+}

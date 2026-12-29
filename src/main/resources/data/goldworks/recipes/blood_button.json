@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "goldworks:blood_planks"
+    }
+  ],
+  "result": {
+    "item": "goldworks:blood_button",
+    "count": 1
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "dynamictrees:item/standard_seed",
+  "textures": { "layer0": "dynamictrees:item/blood_seed" }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Spirit Essence",
+  "icon": "goldworks:spirit_essence",
+  "category": "goldworks:calamity",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_essence",
+      "title": "Spirit Essence",
+      "text": "A spirit crystal left behind by spirit creatures. Spirit deer, butterflies, wardens, archers, ancient tree spirits and spirit guardians each drop an essence on death with 25% chance, +5% per Looting level."
+    },
+    {
+      "type": "text",
+      "text": "Each essence records the creature it came from. Use it as a template in the essence copier to duplicate it endlessly."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+	{
+		"select": "goldworks:spirit_land",
+		"apply": {
+			"species": "goldworks:spirit",
+			"density": [1.0],
+			"chance": 1.0
+		}
+	},
+	{
+		"select": "goldworks:blood_spirit_forest",
+		"apply": {
+			"species": "goldworks:blood",
+			"density": [1.0],
+			"chance": 1.0
+		}
+	}
+]

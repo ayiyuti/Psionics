@@ -1,0 +1,11 @@
+{
+  "common_leaves": "goldworks:spirit",
+  "common_species": "goldworks:spirit",
+  "primitive_log": "goldworks:spirit_log",
+  "primitive_stripped_log": "goldworks:spirit_log_stripped",
+  "max_branch_radius": 8,
+  "texture_overrides": {
+    "stripped_branch": "goldworks:block/stripped_spirit_log",
+    "stripped_branch_top": "goldworks:block/stripped_spirit_log_top"
+  }
+}

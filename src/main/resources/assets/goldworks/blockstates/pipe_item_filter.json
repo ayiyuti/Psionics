@@ -1,0 +1,196 @@
+{
+ "variants": {
+  "down=false,east=false,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_000000"
+  },
+  "down=true,east=false,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_100000"
+  },
+  "down=false,east=true,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_010000"
+  },
+  "down=true,east=true,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_110000"
+  },
+  "down=false,east=false,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_001000"
+  },
+  "down=true,east=false,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_101000"
+  },
+  "down=false,east=true,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_011000"
+  },
+  "down=true,east=true,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_111000"
+  },
+  "down=false,east=false,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_000100"
+  },
+  "down=true,east=false,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_100100"
+  },
+  "down=false,east=true,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_010100"
+  },
+  "down=true,east=true,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_110100"
+  },
+  "down=false,east=false,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_001100"
+  },
+  "down=true,east=false,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_101100"
+  },
+  "down=false,east=true,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_011100"
+  },
+  "down=true,east=true,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_111100"
+  },
+  "down=false,east=false,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_000010"
+  },
+  "down=true,east=false,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_100010"
+  },
+  "down=false,east=true,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_010010"
+  },
+  "down=true,east=true,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_110010"
+  },
+  "down=false,east=false,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_001010"
+  },
+  "down=true,east=false,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_101010"
+  },
+  "down=false,east=true,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_011010"
+  },
+  "down=true,east=true,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_111010"
+  },
+  "down=false,east=false,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_000110"
+  },
+  "down=true,east=false,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_100110"
+  },
+  "down=false,east=true,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_010110"
+  },
+  "down=true,east=true,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_110110"
+  },
+  "down=false,east=false,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_001110"
+  },
+  "down=true,east=false,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_101110"
+  },
+  "down=false,east=true,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_011110"
+  },
+  "down=true,east=true,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_item_filter/conn_111110"
+  },
+  "down=false,east=false,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_000001"
+  },
+  "down=true,east=false,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_100001"
+  },
+  "down=false,east=true,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_010001"
+  },
+  "down=true,east=true,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_110001"
+  },
+  "down=false,east=false,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_001001"
+  },
+  "down=true,east=false,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_101001"
+  },
+  "down=false,east=true,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_011001"
+  },
+  "down=true,east=true,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_111001"
+  },
+  "down=false,east=false,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_000101"
+  },
+  "down=true,east=false,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_100101"
+  },
+  "down=false,east=true,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_010101"
+  },
+  "down=true,east=true,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_110101"
+  },
+  "down=false,east=false,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_001101"
+  },
+  "down=true,east=false,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_101101"
+  },
+  "down=false,east=true,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_011101"
+  },
+  "down=true,east=true,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_111101"
+  },
+  "down=false,east=false,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_000011"
+  },
+  "down=true,east=false,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_100011"
+  },
+  "down=false,east=true,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_010011"
+  },
+  "down=true,east=true,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_110011"
+  },
+  "down=false,east=false,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_001011"
+  },
+  "down=true,east=false,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_101011"
+  },
+  "down=false,east=true,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_011011"
+  },
+  "down=true,east=true,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_111011"
+  },
+  "down=false,east=false,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_000111"
+  },
+  "down=true,east=false,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_100111"
+  },
+  "down=false,east=true,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_010111"
+  },
+  "down=true,east=true,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_110111"
+  },
+  "down=false,east=false,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_001111"
+  },
+  "down=true,east=false,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_101111"
+  },
+  "down=false,east=true,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_011111"
+  },
+  "down=true,east=true,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_item_filter/conn_111111"
+  }
+ }
+}

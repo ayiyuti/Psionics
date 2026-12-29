@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "lit=false,facing=north": { "model": "goldworks:block/gold_coin_melter" },
+    "lit=false,facing=east":  { "model": "goldworks:block/gold_coin_melter", "y": 90 },
+    "lit=false,facing=south": { "model": "goldworks:block/gold_coin_melter", "y": 180 },
+    "lit=false,facing=west":  { "model": "goldworks:block/gold_coin_melter", "y": 270 },
+    "lit=true,facing=north":  { "model": "goldworks:block/gold_coin_melter_on" },
+    "lit=true,facing=east":   { "model": "goldworks:block/gold_coin_melter_on", "y": 90 },
+    "lit=true,facing=south":  { "model": "goldworks:block/gold_coin_melter_on", "y": 180 },
+    "lit=true,facing=west":   { "model": "goldworks:block/gold_coin_melter_on", "y": 270 }
+  }
+}

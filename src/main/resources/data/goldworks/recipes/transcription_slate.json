@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:stone_slab",
+      "count": 1
+    },
+    {
+      "item": "goldworks:spirit_dust",
+      "count": 2
+    }
+  ],
+  "result": {
+    "item": "goldworks:transcription_slate",
+    "count": 1
+  }
+}

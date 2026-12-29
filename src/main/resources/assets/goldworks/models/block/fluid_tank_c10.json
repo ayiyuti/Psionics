@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "goldworks:block/fluid_tank_side",
+    "up": "goldworks:block/fluid_tank_top_m10",
+    "down": "goldworks:block/fluid_tank_top_m9",
+    "north": "goldworks:block/fluid_tank_side_m4",
+    "south": "goldworks:block/fluid_tank_side_m8",
+    "west": "goldworks:block/fluid_tank_side_m8",
+    "east": "goldworks:block/fluid_tank_side_m4"
+  }
+}

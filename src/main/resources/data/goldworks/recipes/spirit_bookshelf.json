@@ -1,0 +1,13 @@
+{
+  "conditions": [
+    { "type": "forge:mod_loaded", "modid": "apotheosis" }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["A", "B", "G"],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "B": { "item": "minecraft:bookshelf" },
+    "G": { "item": "goldworks:spirit_gold_ingot" }
+  },
+  "result": { "item": "goldworks:spirit_bookshelf", "count": 1 }
+}

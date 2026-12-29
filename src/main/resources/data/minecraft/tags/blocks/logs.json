@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "goldworks:spirit_log",
+    "goldworks:spirit_log_stripped",
+    "goldworks:blood_log",
+    "goldworks:blood_log_stripped"
+  ]
+}

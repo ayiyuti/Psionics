@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DC"
+  ],
+  "key": {
+    "D": {
+      "item": "goldworks:spirit_dust",
+      "count": 2
+    },
+    "C": {
+      "item": "goldworks:spell_core_heal",
+      "count": 1
+    }
+  },
+  "result": {
+    "item": "goldworks:spell_piece_heal",
+    "count": 2
+  }
+}

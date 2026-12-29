@@ -1,0 +1,388 @@
+{
+ "variants": {
+  "open=true,down=false,east=false,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_000000"
+  },
+  "open=false,down=false,east=false,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_000000"
+  },
+  "open=true,down=true,east=false,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_100000"
+  },
+  "open=false,down=true,east=false,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_100000"
+  },
+  "open=true,down=false,east=true,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_010000"
+  },
+  "open=false,down=false,east=true,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_010000"
+  },
+  "open=true,down=true,east=true,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_110000"
+  },
+  "open=false,down=true,east=true,north=false,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_110000"
+  },
+  "open=true,down=false,east=false,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_001000"
+  },
+  "open=false,down=false,east=false,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_001000"
+  },
+  "open=true,down=true,east=false,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_101000"
+  },
+  "open=false,down=true,east=false,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_101000"
+  },
+  "open=true,down=false,east=true,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_011000"
+  },
+  "open=false,down=false,east=true,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_011000"
+  },
+  "open=true,down=true,east=true,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_111000"
+  },
+  "open=false,down=true,east=true,north=true,south=false,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_111000"
+  },
+  "open=true,down=false,east=false,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_000100"
+  },
+  "open=false,down=false,east=false,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_000100"
+  },
+  "open=true,down=true,east=false,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_100100"
+  },
+  "open=false,down=true,east=false,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_100100"
+  },
+  "open=true,down=false,east=true,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_010100"
+  },
+  "open=false,down=false,east=true,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_010100"
+  },
+  "open=true,down=true,east=true,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_110100"
+  },
+  "open=false,down=true,east=true,north=false,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_110100"
+  },
+  "open=true,down=false,east=false,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_001100"
+  },
+  "open=false,down=false,east=false,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_001100"
+  },
+  "open=true,down=true,east=false,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_101100"
+  },
+  "open=false,down=true,east=false,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_101100"
+  },
+  "open=true,down=false,east=true,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_011100"
+  },
+  "open=false,down=false,east=true,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_011100"
+  },
+  "open=true,down=true,east=true,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_111100"
+  },
+  "open=false,down=true,east=true,north=true,south=true,up=false,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_111100"
+  },
+  "open=true,down=false,east=false,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_000010"
+  },
+  "open=false,down=false,east=false,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_000010"
+  },
+  "open=true,down=true,east=false,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_100010"
+  },
+  "open=false,down=true,east=false,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_100010"
+  },
+  "open=true,down=false,east=true,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_010010"
+  },
+  "open=false,down=false,east=true,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_010010"
+  },
+  "open=true,down=true,east=true,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_110010"
+  },
+  "open=false,down=true,east=true,north=false,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_110010"
+  },
+  "open=true,down=false,east=false,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_001010"
+  },
+  "open=false,down=false,east=false,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_001010"
+  },
+  "open=true,down=true,east=false,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_101010"
+  },
+  "open=false,down=true,east=false,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_101010"
+  },
+  "open=true,down=false,east=true,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_011010"
+  },
+  "open=false,down=false,east=true,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_011010"
+  },
+  "open=true,down=true,east=true,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_111010"
+  },
+  "open=false,down=true,east=true,north=true,south=false,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_111010"
+  },
+  "open=true,down=false,east=false,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_000110"
+  },
+  "open=false,down=false,east=false,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_000110"
+  },
+  "open=true,down=true,east=false,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_100110"
+  },
+  "open=false,down=true,east=false,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_100110"
+  },
+  "open=true,down=false,east=true,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_010110"
+  },
+  "open=false,down=false,east=true,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_010110"
+  },
+  "open=true,down=true,east=true,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_110110"
+  },
+  "open=false,down=true,east=true,north=false,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_110110"
+  },
+  "open=true,down=false,east=false,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_001110"
+  },
+  "open=false,down=false,east=false,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_001110"
+  },
+  "open=true,down=true,east=false,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_101110"
+  },
+  "open=false,down=true,east=false,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_101110"
+  },
+  "open=true,down=false,east=true,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_011110"
+  },
+  "open=false,down=false,east=true,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_011110"
+  },
+  "open=true,down=true,east=true,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_open/conn_111110"
+  },
+  "open=false,down=true,east=true,north=true,south=true,up=true,west=false": {
+   "model": "goldworks:block/pipe_valve_closed/conn_111110"
+  },
+  "open=true,down=false,east=false,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_000001"
+  },
+  "open=false,down=false,east=false,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_000001"
+  },
+  "open=true,down=true,east=false,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_100001"
+  },
+  "open=false,down=true,east=false,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_100001"
+  },
+  "open=true,down=false,east=true,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_010001"
+  },
+  "open=false,down=false,east=true,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_010001"
+  },
+  "open=true,down=true,east=true,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_110001"
+  },
+  "open=false,down=true,east=true,north=false,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_110001"
+  },
+  "open=true,down=false,east=false,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_001001"
+  },
+  "open=false,down=false,east=false,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_001001"
+  },
+  "open=true,down=true,east=false,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_101001"
+  },
+  "open=false,down=true,east=false,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_101001"
+  },
+  "open=true,down=false,east=true,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_011001"
+  },
+  "open=false,down=false,east=true,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_011001"
+  },
+  "open=true,down=true,east=true,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_111001"
+  },
+  "open=false,down=true,east=true,north=true,south=false,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_111001"
+  },
+  "open=true,down=false,east=false,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_000101"
+  },
+  "open=false,down=false,east=false,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_000101"
+  },
+  "open=true,down=true,east=false,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_100101"
+  },
+  "open=false,down=true,east=false,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_100101"
+  },
+  "open=true,down=false,east=true,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_010101"
+  },
+  "open=false,down=false,east=true,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_010101"
+  },
+  "open=true,down=true,east=true,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_110101"
+  },
+  "open=false,down=true,east=true,north=false,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_110101"
+  },
+  "open=true,down=false,east=false,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_001101"
+  },
+  "open=false,down=false,east=false,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_001101"
+  },
+  "open=true,down=true,east=false,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_101101"
+  },
+  "open=false,down=true,east=false,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_101101"
+  },
+  "open=true,down=false,east=true,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_011101"
+  },
+  "open=false,down=false,east=true,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_011101"
+  },
+  "open=true,down=true,east=true,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_111101"
+  },
+  "open=false,down=true,east=true,north=true,south=true,up=false,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_111101"
+  },
+  "open=true,down=false,east=false,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_000011"
+  },
+  "open=false,down=false,east=false,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_000011"
+  },
+  "open=true,down=true,east=false,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_100011"
+  },
+  "open=false,down=true,east=false,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_100011"
+  },
+  "open=true,down=false,east=true,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_010011"
+  },
+  "open=false,down=false,east=true,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_010011"
+  },
+  "open=true,down=true,east=true,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_110011"
+  },
+  "open=false,down=true,east=true,north=false,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_110011"
+  },
+  "open=true,down=false,east=false,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_001011"
+  },
+  "open=false,down=false,east=false,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_001011"
+  },
+  "open=true,down=true,east=false,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_101011"
+  },
+  "open=false,down=true,east=false,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_101011"
+  },
+  "open=true,down=false,east=true,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_011011"
+  },
+  "open=false,down=false,east=true,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_011011"
+  },
+  "open=true,down=true,east=true,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_111011"
+  },
+  "open=false,down=true,east=true,north=true,south=false,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_111011"
+  },
+  "open=true,down=false,east=false,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_000111"
+  },
+  "open=false,down=false,east=false,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_000111"
+  },
+  "open=true,down=true,east=false,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_100111"
+  },
+  "open=false,down=true,east=false,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_100111"
+  },
+  "open=true,down=false,east=true,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_010111"
+  },
+  "open=false,down=false,east=true,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_010111"
+  },
+  "open=true,down=true,east=true,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_110111"
+  },
+  "open=false,down=true,east=true,north=false,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_110111"
+  },
+  "open=true,down=false,east=false,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_001111"
+  },
+  "open=false,down=false,east=false,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_001111"
+  },
+  "open=true,down=true,east=false,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_101111"
+  },
+  "open=false,down=true,east=false,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_101111"
+  },
+  "open=true,down=false,east=true,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_011111"
+  },
+  "open=false,down=false,east=true,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_011111"
+  },
+  "open=true,down=true,east=true,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_open/conn_111111"
+  },
+  "open=false,down=true,east=true,north=true,south=true,up=true,west=true": {
+   "model": "goldworks:block/pipe_valve_closed/conn_111111"
+  }
+ }
+}

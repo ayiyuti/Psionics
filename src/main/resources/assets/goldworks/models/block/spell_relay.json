@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#base",
+    "base": "goldworks:block/spell_relay_base",
+    "side": "goldworks:block/spell_relay_side",
+    "crystal": "goldworks:block/spell_relay_crystal"
+  },
+  "elements": [
+    {
+      "name": "base",
+      "from": [2, 0, 2],
+      "to": [14, 3, 14],
+      "faces": {
+        "north": { "texture": "#base" },
+        "south": { "texture": "#base" },
+        "west": { "texture": "#base" },
+        "east": { "texture": "#base" },
+        "up": { "texture": "#base" },
+        "down": { "texture": "#base" }
+      }
+    },
+    {
+      "name": "body",
+      "from": [4, 3, 4],
+      "to": [12, 10, 12],
+      "faces": {
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "down": { "texture": "#base" }
+      }
+    },
+    {
+      "name": "crystal_column",
+      "from": [5, 10, 5],
+      "to": [11, 14, 11],
+      "faces": {
+        "north": { "texture": "#crystal" },
+        "south": { "texture": "#crystal" },
+        "west": { "texture": "#crystal" },
+        "east": { "texture": "#crystal" },
+        "up": { "texture": "#crystal" },
+        "down": { "texture": "#crystal" }
+      }
+    }
+  ]
+}

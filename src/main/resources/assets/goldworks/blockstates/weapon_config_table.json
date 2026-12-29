@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "goldworks:block/weapon_config_table"
+    }
+  }
+}

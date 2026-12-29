@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["EGE", "GCG", "EGE"],
+  "key": {
+    "E": { "item": "goldworks:spirit_essence" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "C": { "item": "goldworks:calamity_essence" }
+  },
+  "result": { "item": "goldworks:spirit_beacon", "count": 1 }
+}

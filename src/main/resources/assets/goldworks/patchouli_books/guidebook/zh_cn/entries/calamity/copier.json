@@ -1,0 +1,23 @@
+{
+  "name": "精魄复制阵",
+  "icon": "goldworks:essence_copier",
+  "category": "goldworks:calamity",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:essence_copier",
+      "title": "精魄复制阵",
+      "text": "手持精魄右键放入模板；用灵能球术式弹命中充能，每次 +100 灵能，攒满 800 复制出一张相同精魄——模板保留，可继续复制。空手右键看进度，潜行空手取回模板。"
+    },
+    {
+      "type": "text",
+      "text": "灵灾期间灵能躁动，充能效率翻倍——灵灾时复制精魄事半功倍。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:essence_copier",
+      "title": "合成"
+    }
+  ]
+}

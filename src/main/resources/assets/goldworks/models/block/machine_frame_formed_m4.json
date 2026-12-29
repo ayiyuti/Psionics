@@ -1,0 +1,32 @@
+{
+  "parent": "goldworks:block/machine_frame_formed",
+  "textures": { "gem": "goldworks:block/module_silk_gem" },
+  "elements": [
+    {
+      "name": "corner_post",
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "north": { "texture": "#machine", "uv": [0, 11.25, 2, 12.875] },
+        "south": { "texture": "#machine", "uv": [0, 11.25, 2, 12.875] },
+        "east": { "texture": "#machine", "uv": [0, 11.25, 2, 12.875] },
+        "west": { "texture": "#machine", "uv": [0, 11.25, 2, 12.875] },
+        "up": { "texture": "#machine", "uv": [0, 9, 2, 11] },
+        "down": { "texture": "#machine", "uv": [2, 6.5, 3, 7.5] }
+      }
+    },
+    {
+      "name": "module_gem",
+      "from": [5, 16, 5],
+      "to": [11, 19, 11],
+      "faces": {
+        "north": { "texture": "#gem", "uv": [0, 0, 16, 16] },
+        "south": { "texture": "#gem", "uv": [0, 0, 16, 16] },
+        "east": { "texture": "#gem", "uv": [0, 0, 16, 16] },
+        "west": { "texture": "#gem", "uv": [0, 0, 16, 16] },
+        "up": { "texture": "#gem", "uv": [0, 0, 16, 16] },
+        "down": { "texture": "#gem", "uv": [0, 0, 16, 16] }
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "family": "goldworks:blood",
+  "tapering": 0.3,
+  "signal_energy": 12.0,
+  "growth_rate": 0.8,
+  "leaves_properties": "goldworks:blood",
+  "environment_factors": {
+    "#forge:is_cold": 0.75,
+    "#forge:is_dry": 0.5
+  },
+  "perfect_biomes": {
+    "types": [
+      "forest"
+    ]
+  },
+  "primitive_sapling": "goldworks:blood_sapling",
+  "lang_overrides": {
+    "seed": "Blood Tree Seed"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "GDG",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "goldworks:spirit_gold_ingot",
+      "count": 1
+    },
+    "G": {
+      "item": "minecraft:glass_bottle",
+      "count": 1
+    },
+    "D": {
+      "item": "goldworks:spirit_dust",
+      "count": 1
+    }
+  },
+  "result": {
+    "item": "goldworks:spell_editing_table",
+    "count": 1
+  }
+}

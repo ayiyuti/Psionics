@@ -1,0 +1,28 @@
+{
+  "name": "Spell Editing",
+  "icon": "goldworks:spell_editing_table",
+  "category": "goldworks:spell",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_editing_table",
+      "title": "Spell Editing Table",
+      "text": "Put spell pieces on the rack, arrange and connect them on the canvas, then compile a custom spell round. Compiling costs 1 blank spell round plus 1 spirit dust per effect piece."
+    },
+    {
+      "type": "text",
+      "text": "Pieces come in three kinds: effect pieces (bolt, burn, heal, blink, smite, levitate, ward, snare, spirit ball) do the work; modifier pieces (damage up, radius, pierce, multishot, twin, extend, efficiency, swiftness) enhance adjacent effects; parameter pieces (selectors and vectors) attach to an effect's input face to change its target or position."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spell_editing_table",
+      "title": "Crafting"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:blank_spell_round",
+      "title": "Crafting"
+    }
+  ]
+}

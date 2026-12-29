@@ -1,0 +1,20 @@
+{
+  "textures": {
+    "core": "goldworks:block/spirit_diffuser_core",
+    "particle": "goldworks:block/spirit_diffuser_core"
+  },
+  "elements": [
+    {
+      "name": "core_cube",
+      "from": [5.75, 5.75, 5.75], "to": [10.25, 10.25, 10.25],
+      "faces": {
+        "north": { "texture": "#core", "uv": [0, 0, 16, 16] },
+        "south": { "texture": "#core", "uv": [0, 0, 16, 16] },
+        "east":  { "texture": "#core", "uv": [0, 0, 16, 16] },
+        "west":  { "texture": "#core", "uv": [0, 0, 16, 16] },
+        "up":    { "texture": "#core", "uv": [0, 0, 16, 16] },
+        "down":  { "texture": "#core", "uv": [0, 0, 16, 16] }
+      }
+    }
+  ]
+}

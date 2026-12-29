@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "level=0": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=1": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=2": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=3": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=4": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=5": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=6": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=7": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=8": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=9": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=10": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=11": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=12": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=13": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=14": {
+      "model": "goldworks:block/molten_coin"
+    },
+    "level=15": {
+      "model": "goldworks:block/molten_coin"
+    }
+  }
+}

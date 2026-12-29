@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "goldworks:block/blood_slab"
+    },
+    "type=top": {
+      "model": "goldworks:block/blood_slab_top"
+    },
+    "type=double": {
+      "model": "goldworks:block/blood_slab_double"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "发射器与中继器",
+  "icon": "goldworks:spell_emitter",
+  "category": "goldworks:spell",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_emitter",
+      "title": "术式发射器",
+      "text": "红石信号触发时朝面对方向发射一次。手持术式弹或灵能枪右键装填（单弹槽）；充能石板右键充能；潜行空手取出；空手右键看状态。高级版内置灵能上限 30000（基础版 10 倍）。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_relay",
+      "title": "术式中继器",
+      "text": "接住术式发射器的光束后，朝绑定目标（或自身朝向）续射，可链式串联最多 8 台。多相中继器可绑定最多 5 个目标，光束同时朝每个目标续射。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_amplifier",
+      "title": "术式增幅水晶",
+      "text": "右键嵌入术式发射器（最多 3 颗）：每颗射程 +8、耗能 -10%；潜行持水晶右键取出。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spell_emitter",
+      "title": "合成"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spell_relay",
+      "title": "合成"
+    }
+  ]
+}

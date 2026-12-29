@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "goldworks:spirit_gold_ingot",
+      "count": 1
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "goldworks:core_plugin_basic",
+    "count": 1
+  }
+}

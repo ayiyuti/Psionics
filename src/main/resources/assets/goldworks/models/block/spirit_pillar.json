@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "goldworks:block/spirit_pillar_top",
+    "side": "goldworks:block/spirit_pillar"
+  }
+}

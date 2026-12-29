@@ -1,0 +1,41 @@
+{
+  "textures": {
+    "dust": "goldworks:block/spirit_dust_ground_line",
+    "particle": "goldworks:block/spirit_dust_ground_line"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#dust",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#dust"
+        },
+        "north": {
+          "texture": "#dust"
+        },
+        "south": {
+          "texture": "#dust"
+        },
+        "west": {
+          "texture": "#dust"
+        },
+        "east": {
+          "texture": "#dust"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "type": "goldworks:spirit_ruins",
+  "biomes": "#goldworks:spirit_ruins_biomes",
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "goldworks:block/spirit_leaves"
+  },
+  "render_type": "minecraft:cutout"
+}

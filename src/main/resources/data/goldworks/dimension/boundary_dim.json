@@ -1,0 +1,12 @@
+{
+  "type": "goldworks:boundary_dim",
+  "generator": {
+    "type": "goldworks:boundary",
+    "biome_source": {
+      "type": "goldworks:boundary",
+      "spirit_biome": "goldworks:spirit_land",
+      "blood_biome": "goldworks:blood_spirit_forest",
+      "corridor_biome": "minecraft:the_void"
+    }
+  }
+}

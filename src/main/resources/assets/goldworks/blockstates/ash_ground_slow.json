@@ -1,0 +1,120 @@
+{
+  "variants": {
+    "north=false,south=false,east=false,west=false,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_dot"
+    },
+    "north=false,south=false,east=false,west=false,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_dot"
+    },
+    "north=false,south=false,east=false,west=true,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_end",
+      "y": 270
+    },
+    "north=false,south=false,east=false,west=true,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_end",
+      "y": 270
+    },
+    "north=false,south=false,east=true,west=false,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_end",
+      "y": 90
+    },
+    "north=false,south=false,east=true,west=false,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_end",
+      "y": 90
+    },
+    "north=false,south=false,east=true,west=true,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_line"
+    },
+    "north=false,south=false,east=true,west=true,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_line"
+    },
+    "north=false,south=true,east=false,west=false,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_end",
+      "y": 180
+    },
+    "north=false,south=true,east=false,west=false,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_end",
+      "y": 180
+    },
+    "north=false,south=true,east=false,west=true,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_corner",
+      "y": 180
+    },
+    "north=false,south=true,east=false,west=true,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_corner",
+      "y": 180
+    },
+    "north=false,south=true,east=true,west=false,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_corner",
+      "y": 90
+    },
+    "north=false,south=true,east=true,west=false,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_corner",
+      "y": 90
+    },
+    "north=false,south=true,east=true,west=true,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_t",
+      "y": 90
+    },
+    "north=false,south=true,east=true,west=true,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_t",
+      "y": 90
+    },
+    "north=true,south=false,east=false,west=false,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_end"
+    },
+    "north=true,south=false,east=false,west=false,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_end"
+    },
+    "north=true,south=false,east=false,west=true,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_corner",
+      "y": 270
+    },
+    "north=true,south=false,east=false,west=true,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_corner",
+      "y": 270
+    },
+    "north=true,south=false,east=true,west=false,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_corner"
+    },
+    "north=true,south=false,east=true,west=false,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_corner"
+    },
+    "north=true,south=false,east=true,west=true,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_t",
+      "y": 270
+    },
+    "north=true,south=false,east=true,west=true,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_t",
+      "y": 270
+    },
+    "north=true,south=true,east=false,west=false,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_line",
+      "y": 90
+    },
+    "north=true,south=true,east=false,west=false,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_line",
+      "y": 90
+    },
+    "north=true,south=true,east=false,west=true,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_t",
+      "y": 180
+    },
+    "north=true,south=true,east=false,west=true,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_t",
+      "y": 180
+    },
+    "north=true,south=true,east=true,west=false,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_t"
+    },
+    "north=true,south=true,east=true,west=false,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_t"
+    },
+    "north=true,south=true,east=true,west=true,lit=false": {
+      "model": "goldworks:block/ash_ground_slow_cross"
+    },
+    "north=true,south=true,east=true,west=true,lit=true": {
+      "model": "goldworks:block/ash_ground_slow_cross"
+    }
+  }
+}

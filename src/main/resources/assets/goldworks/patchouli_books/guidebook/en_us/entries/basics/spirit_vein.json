@@ -1,0 +1,23 @@
+{
+  "name": "Spirit Veins",
+  "icon": "goldworks:spirit_lens",
+  "category": "goldworks:basics",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Spirit veins are spirit-infused ore veins underground, in three grades: barren, normal and rich. To find them, craft a spirit detector first."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_detector",
+      "title": "Spirit Detector",
+      "text": "Right-click with the detector in hand to measure the spirit vein content of the current chunk. Richer veins mean more spirit resources to harvest."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_detector",
+      "title": "Crafting"
+    }
+  ]
+}

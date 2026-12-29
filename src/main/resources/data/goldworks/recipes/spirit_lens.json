@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["DPD", "DID"],
+  "key": {
+    "D": { "item": "goldworks:spirit_dust" },
+    "P": { "item": "minecraft:glass_pane" },
+    "I": { "item": "goldworks:spirit_gold_ingot" }
+  },
+  "result": { "item": "goldworks:spirit_lens", "count": 1 }
+}

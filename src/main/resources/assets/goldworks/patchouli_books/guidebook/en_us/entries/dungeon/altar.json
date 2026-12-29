@@ -1,0 +1,20 @@
+{
+  "name": "Lower Altar & Pads",
+  "icon": "goldworks:dungeon_altar",
+  "category": "goldworks:dungeon",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:dungeon_altar",
+      "title": "Lower Altar",
+      "text": "Offer a handful of gold coins to teleport to the lower floor's shifted region - a separate deepslate-layer dungeon."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:dungeon_pad",
+      "title": "Lower Teleport Pad",
+      "text": "A free teleport pad: upper floor to lower, lower back to upper, always landing somewhere safe."
+    }
+  ]
+}

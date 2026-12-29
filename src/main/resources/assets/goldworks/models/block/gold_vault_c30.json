@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "goldworks:block/gold_vault_side",
+    "up": "goldworks:block/gold_vault_inner",
+    "down": "goldworks:block/gold_vault_side",
+    "north": "goldworks:block/gold_vault_inner",
+    "south": "goldworks:block/gold_vault_inner",
+    "west": "goldworks:block/gold_vault_side",
+    "east": "goldworks:block/gold_vault_inner"
+  }
+}

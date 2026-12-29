@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "goldworks:block/potion_infuser" },
+    "lit=true": { "model": "goldworks:block/potion_infuser_lit" }
+  }
+}

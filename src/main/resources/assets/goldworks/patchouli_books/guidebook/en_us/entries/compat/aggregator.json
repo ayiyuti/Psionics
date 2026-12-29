@@ -1,0 +1,23 @@
+{
+  "name": "Spirit Aggregator",
+  "icon": "goldworks:spirit_aggregator",
+  "category": "goldworks:compat",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_aggregator",
+      "title": "Spirit Aggregator",
+      "text": "Hit it with a spirit-ball spell and it converts spirit energy at 1:10 into magic devices - a mana pool (Botania) gets mana, a source jar (Ars Nouveau) gets source."
+    },
+    {
+      "type": "text",
+      "text": "Overflow relays: once the adjacent device is full, the rest flows outward through the connected storage network - line up source jars and the first full one automatically fills the next."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_aggregator",
+      "title": "Crafting"
+    }
+  ]
+}

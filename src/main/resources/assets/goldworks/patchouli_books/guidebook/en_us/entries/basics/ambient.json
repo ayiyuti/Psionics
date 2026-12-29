@@ -1,0 +1,23 @@
+{
+  "name": "Ambient Energy",
+  "icon": "goldworks:spirit_lens",
+  "category": "goldworks:basics",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_lens",
+      "title": "Spirit Lens",
+      "text": "Hold the spirit lens to see the ambient spirit energy around you. It ranges from barren, thin, normal, rich to abundant - see it first, then guide it."
+    },
+    {
+      "type": "text",
+      "text": "Ambient energy affects pedestal charging and more. To enrich an area, use a spirit diffuser core or pedestal charging."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_lens",
+      "title": "Crafting"
+    }
+  ]
+}

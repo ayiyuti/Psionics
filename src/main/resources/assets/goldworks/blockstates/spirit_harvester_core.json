@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "formed=false": { "model": "goldworks:block/spirit_harvester_core" },
+    "formed=true": { "model": "goldworks:block/spirit_harvester_core_formed" }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "goldworks:block/spirit_slab"
+    },
+    "type=top": {
+      "model": "goldworks:block/spirit_slab_top"
+    },
+    "type=double": {
+      "model": "goldworks:block/spirit_slab_double"
+    }
+  }
+}

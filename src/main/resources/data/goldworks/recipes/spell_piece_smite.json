@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "goldworks:spirit_dust",
+      "count": 1
+    },
+    {
+      "item": "minecraft:lightning_rod",
+      "count": 1
+    }
+  ],
+  "result": {
+    "item": "goldworks:spell_piece_smite",
+    "count": 2
+  }
+}

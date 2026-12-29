@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["C", "G", "S"],
+  "key": {
+    "C": { "item": "goldworks:spell_core_bolt" },
+    "G": { "item": "goldworks:spirit_gold_ingot" },
+    "S": { "item": "minecraft:smooth_stone" }
+  },
+  "result": { "item": "goldworks:spell_emitter", "count": 1 }
+}

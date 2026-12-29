@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["G", "S", "S"],
+  "key": {
+    "G": { "item": "goldworks:spirit_gold_ingot" },
+    "S": { "item": "minecraft:smooth_stone" }
+  },
+  "result": { "item": "goldworks:spirit_pedestal", "count": 1 }
+}

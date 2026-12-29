@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "hidden=false,corner=false,module=0": { "model": "goldworks:block/machine_frame" },
+    "hidden=false,corner=false,module=1": { "model": "goldworks:block/machine_frame_m1" },
+    "hidden=false,corner=false,module=2": { "model": "goldworks:block/machine_frame_m2" },
+    "hidden=false,corner=false,module=3": { "model": "goldworks:block/machine_frame_m3" },
+    "hidden=false,corner=false,module=4": { "model": "goldworks:block/machine_frame_m4" },
+    "hidden=false,corner=true,module=0": { "model": "goldworks:block/machine_frame" },
+    "hidden=false,corner=true,module=1": { "model": "goldworks:block/machine_frame_m1" },
+    "hidden=false,corner=true,module=2": { "model": "goldworks:block/machine_frame_m2" },
+    "hidden=false,corner=true,module=3": { "model": "goldworks:block/machine_frame_m3" },
+    "hidden=false,corner=true,module=4": { "model": "goldworks:block/machine_frame_m4" },
+    "hidden=true,corner=false,module=0": { "model": "goldworks:block/machine_frame_hidden" },
+    "hidden=true,corner=false,module=1": { "model": "goldworks:block/machine_frame_hidden" },
+    "hidden=true,corner=false,module=2": { "model": "goldworks:block/machine_frame_hidden" },
+    "hidden=true,corner=false,module=3": { "model": "goldworks:block/machine_frame_hidden" },
+    "hidden=true,corner=false,module=4": { "model": "goldworks:block/machine_frame_hidden" },
+    "hidden=true,corner=true,module=0": { "model": "goldworks:block/machine_frame_formed" },
+    "hidden=true,corner=true,module=1": { "model": "goldworks:block/machine_frame_formed_m1" },
+    "hidden=true,corner=true,module=2": { "model": "goldworks:block/machine_frame_formed_m2" },
+    "hidden=true,corner=true,module=3": { "model": "goldworks:block/machine_frame_formed_m3" },
+    "hidden=true,corner=true,module=4": { "model": "goldworks:block/machine_frame_formed_m4" }
+  }
+}

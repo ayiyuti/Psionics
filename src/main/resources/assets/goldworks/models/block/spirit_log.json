@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "goldworks:block/spirit_log_top",
+    "side": "goldworks:block/spirit_log"
+  }
+}

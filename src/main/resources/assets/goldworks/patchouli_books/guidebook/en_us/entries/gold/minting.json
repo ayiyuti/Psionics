@@ -1,0 +1,30 @@
+{
+  "name": "Minting & Melting",
+  "icon": "goldworks:gold_coin_mint",
+  "category": "goldworks:gold",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:gold_coin_mint",
+      "title": "Coin Mint",
+      "text": "Insert a coin mold to mint coins, or an ingot mold to cast spirit gold ingots - molds are never consumed."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:gold_coin_melter",
+      "title": "Coin Melter",
+      "text": "Melts coins into molten coin fluid, moveable with fluid pipes, tanks and buckets. Minting and melting form a complete coin cycle."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:gold_coin_mint",
+      "title": "Crafting"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:gold_coin_melter",
+      "title": "Crafting"
+    }
+  ]
+}

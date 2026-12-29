@@ -1,0 +1,19 @@
+{
+  "name": "灵能书架",
+  "icon": "goldworks:spirit_bookshelf",
+  "category": "goldworks:compat",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_bookshelf",
+      "title": "灵能书架",
+      "text": "消耗灵能切换附魔属性预设，放在附魔台旁生效（需神化模组）。空手右键轮换预设，潜行右键查看状态；灵能耗尽回落均衡档。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_bookshelf",
+      "title": "合成"
+    }
+  ]
+}

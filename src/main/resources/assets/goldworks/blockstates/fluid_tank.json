@@ -1,0 +1,196 @@
+{
+  "variants": {
+    "down=false,east=false,north=false,south=false,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c0"
+    },
+    "down=true,east=false,north=false,south=false,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c1"
+    },
+    "down=false,east=true,north=false,south=false,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c2"
+    },
+    "down=true,east=true,north=false,south=false,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c3"
+    },
+    "down=false,east=false,north=true,south=false,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c4"
+    },
+    "down=true,east=false,north=true,south=false,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c5"
+    },
+    "down=false,east=true,north=true,south=false,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c6"
+    },
+    "down=true,east=true,north=true,south=false,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c7"
+    },
+    "down=false,east=false,north=false,south=true,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c8"
+    },
+    "down=true,east=false,north=false,south=true,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c9"
+    },
+    "down=false,east=true,north=false,south=true,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c10"
+    },
+    "down=true,east=true,north=false,south=true,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c11"
+    },
+    "down=false,east=false,north=true,south=true,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c12"
+    },
+    "down=true,east=false,north=true,south=true,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c13"
+    },
+    "down=false,east=true,north=true,south=true,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c14"
+    },
+    "down=true,east=true,north=true,south=true,up=false,west=false": {
+      "model": "goldworks:block/fluid_tank_c15"
+    },
+    "down=false,east=false,north=false,south=false,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c16"
+    },
+    "down=true,east=false,north=false,south=false,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c17"
+    },
+    "down=false,east=true,north=false,south=false,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c18"
+    },
+    "down=true,east=true,north=false,south=false,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c19"
+    },
+    "down=false,east=false,north=true,south=false,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c20"
+    },
+    "down=true,east=false,north=true,south=false,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c21"
+    },
+    "down=false,east=true,north=true,south=false,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c22"
+    },
+    "down=true,east=true,north=true,south=false,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c23"
+    },
+    "down=false,east=false,north=false,south=true,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c24"
+    },
+    "down=true,east=false,north=false,south=true,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c25"
+    },
+    "down=false,east=true,north=false,south=true,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c26"
+    },
+    "down=true,east=true,north=false,south=true,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c27"
+    },
+    "down=false,east=false,north=true,south=true,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c28"
+    },
+    "down=true,east=false,north=true,south=true,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c29"
+    },
+    "down=false,east=true,north=true,south=true,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c30"
+    },
+    "down=true,east=true,north=true,south=true,up=true,west=false": {
+      "model": "goldworks:block/fluid_tank_c31"
+    },
+    "down=false,east=false,north=false,south=false,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c32"
+    },
+    "down=true,east=false,north=false,south=false,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c33"
+    },
+    "down=false,east=true,north=false,south=false,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c34"
+    },
+    "down=true,east=true,north=false,south=false,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c35"
+    },
+    "down=false,east=false,north=true,south=false,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c36"
+    },
+    "down=true,east=false,north=true,south=false,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c37"
+    },
+    "down=false,east=true,north=true,south=false,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c38"
+    },
+    "down=true,east=true,north=true,south=false,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c39"
+    },
+    "down=false,east=false,north=false,south=true,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c40"
+    },
+    "down=true,east=false,north=false,south=true,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c41"
+    },
+    "down=false,east=true,north=false,south=true,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c42"
+    },
+    "down=true,east=true,north=false,south=true,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c43"
+    },
+    "down=false,east=false,north=true,south=true,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c44"
+    },
+    "down=true,east=false,north=true,south=true,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c45"
+    },
+    "down=false,east=true,north=true,south=true,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c46"
+    },
+    "down=true,east=true,north=true,south=true,up=false,west=true": {
+      "model": "goldworks:block/fluid_tank_c47"
+    },
+    "down=false,east=false,north=false,south=false,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c48"
+    },
+    "down=true,east=false,north=false,south=false,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c49"
+    },
+    "down=false,east=true,north=false,south=false,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c50"
+    },
+    "down=true,east=true,north=false,south=false,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c51"
+    },
+    "down=false,east=false,north=true,south=false,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c52"
+    },
+    "down=true,east=false,north=true,south=false,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c53"
+    },
+    "down=false,east=true,north=true,south=false,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c54"
+    },
+    "down=true,east=true,north=true,south=false,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c55"
+    },
+    "down=false,east=false,north=false,south=true,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c56"
+    },
+    "down=true,east=false,north=false,south=true,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c57"
+    },
+    "down=false,east=true,north=false,south=true,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c58"
+    },
+    "down=true,east=true,north=false,south=true,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c59"
+    },
+    "down=false,east=false,north=true,south=true,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c60"
+    },
+    "down=true,east=false,north=true,south=true,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c61"
+    },
+    "down=false,east=true,north=true,south=true,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c62"
+    },
+    "down=true,east=true,north=true,south=true,up=true,west=true": {
+      "model": "goldworks:block/fluid_tank_c63"
+    }
+  }
+}

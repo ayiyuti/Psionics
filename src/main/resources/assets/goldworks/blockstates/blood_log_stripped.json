@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "goldworks:block/blood_log_stripped"
+    },
+    "axis=z": {
+      "model": "goldworks:block/blood_log_stripped_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "goldworks:block/blood_log_stripped_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["IS", "IS"],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:smooth_stone" }
+  },
+  "result": { "item": "goldworks:ingot_mold", "count": 1 }
+}

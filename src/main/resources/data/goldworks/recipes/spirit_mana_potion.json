@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "item": "goldworks:spirit_mana_potion",
+    "count": 1
+  }
+}

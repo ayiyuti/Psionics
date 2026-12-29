@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "goldworks:block/spirit_pillar"
+    },
+    "axis=z": {
+      "model": "goldworks:block/spirit_pillar_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "goldworks:block/spirit_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "扩散核心、台座与石板",
+  "icon": "goldworks:spirit_pedestal",
+  "category": "goldworks:basics",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_diffuser_core",
+      "title": "灵能扩散核心",
+      "text": "塞入灵能粉后持续扩散灵能，提升周围 24 格的含灵能量。消耗的灵能粉会积成灰烬，蹲下空手右键取出。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_pedestal",
+      "title": "灵能台座",
+      "text": "放灵能石板充能；手持其他物品右键可展示，空手取回。通红石信号或用灵能权杖右键：消耗石板能量抬升灵能，可突破 100。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_slate",
+      "title": "灵能石板",
+      "text": "放在灵能台座上充能，充能速度看环境灵能。充好的石板在台座充能模式下被消耗，抬升周围灵能。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_pedestal",
+      "title": "合成"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_diffuser_core",
+      "title": "合成"
+    }
+  ]
+}

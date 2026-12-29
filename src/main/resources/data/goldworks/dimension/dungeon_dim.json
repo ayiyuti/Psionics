@@ -1,0 +1,10 @@
+{
+  "type": "goldworks:dungeon_dim",
+  "generator": {
+    "type": "goldworks:dungeon",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "goldworks:dungeon_halls"
+    }
+  }
+}

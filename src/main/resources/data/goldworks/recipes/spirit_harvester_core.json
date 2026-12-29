@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["IRI", "GDG", "ICI"],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone_block" },
+    "G": { "item": "goldworks:spirit_gold_ingot" },
+    "D": { "item": "goldworks:spirit_detector" },
+    "C": { "item": "goldworks:gold_coin" }
+  },
+  "result": { "item": "goldworks:spirit_harvester_core", "count": 1 }
+}

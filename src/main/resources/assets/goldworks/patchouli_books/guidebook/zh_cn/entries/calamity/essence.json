@@ -1,0 +1,18 @@
+{
+  "name": "精魄",
+  "icon": "goldworks:spirit_essence",
+  "category": "goldworks:calamity",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_essence",
+      "title": "精魄",
+      "text": "灵系生物死后留下的灵之结晶。灵鹿、灵蝶、灵卫、灵射手、古树之灵、灵纹守卫死亡时有 25% 概率掉落精魄，抢夺附魔每级 +5%。"
+    },
+    {
+      "type": "text",
+      "text": "每张精魄都记录着它来自哪种生物。放进精魄复制阵当模板，就能无限复制。"
+    }
+  ]
+}

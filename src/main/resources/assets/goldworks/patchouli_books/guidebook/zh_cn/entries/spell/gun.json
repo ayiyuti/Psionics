@@ -1,0 +1,23 @@
+{
+  "name": "术士发射器",
+  "icon": "goldworks:spirit_gun",
+  "category": "goldworks:spell",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_gun",
+      "title": "术士发射器",
+      "text": "右键发射弹匣里的术式弹；手持术式核心右键装载；潜行右键从背包充能石板抽取灵能。去武器配置台装填术式弹、换色和换装插件。"
+    },
+    {
+      "type": "text",
+      "text": "创造版内置无限灵能，开火不消耗。血灵石板充进去的是血灵能，特效强制血红且无法改色。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_gun",
+      "title": "合成"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "下层祭坛与传送阵",
+  "icon": "goldworks:dungeon_altar",
+  "category": "goldworks:dungeon",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:dungeon_altar",
+      "title": "下层祭坛",
+      "text": "投入一定数量的金币，即可传送到下层横移区域——下层是深板岩系的独立地城。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:dungeon_pad",
+      "title": "下层传送阵",
+      "text": "免费传送阵：上层去下层、下层回上层，落点自动选安全位置。"
+    }
+  ]
+}

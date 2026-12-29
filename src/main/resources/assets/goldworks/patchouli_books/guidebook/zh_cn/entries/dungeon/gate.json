@@ -1,0 +1,25 @@
+{
+  "name": "地城之门与罗盘",
+  "icon": "goldworks:dungeon_compass",
+  "category": "goldworks:dungeon",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:dungeon_gate",
+      "title": "地城之门",
+      "text": "踩上地城之门，传送到地下城维度的入口大厅；再踩一次，回到进入前记录的地表位置。当前版本地下城暂未开放，踩上去只会得到一句提示。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:dungeon_compass",
+      "title": "地城罗盘",
+      "text": "右键显示最近的地下城竖井坐标与距离。由 4 金锭 + 指南针合成。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:dungeon_compass",
+      "title": "合成"
+    }
+  ]
+}

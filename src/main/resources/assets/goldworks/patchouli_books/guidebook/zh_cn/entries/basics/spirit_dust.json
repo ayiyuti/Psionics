@@ -1,0 +1,27 @@
+{
+  "name": "灵能加工线",
+  "icon": "goldworks:spirit_crusher",
+  "category": "goldworks:basics",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "灵能金原石用灵能粉碎机磨成灵能粉；2 份灵能金原石加 1 份灵能催化剂，在灵能催化机里出 2 份纯净灵能金原石；纯净原石烧炼成灵能金锭。灵能还原机可以把产物还原回原石。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_crusher",
+      "title": "合成"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_catalyzer",
+      "title": "合成"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_restorer",
+      "title": "合成"
+    }
+  ]
+}

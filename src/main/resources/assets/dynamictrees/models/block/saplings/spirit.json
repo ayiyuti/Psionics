@@ -1,0 +1,5 @@
+{
+  "parent": "dynamictrees:block/smartmodel/sapling",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": { "leaves": "goldworks:block/spirit_leaves", "log": "goldworks:block/spirit_log" }
+}

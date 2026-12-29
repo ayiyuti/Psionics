@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_trapdoor_middle",
+  "textures": {
+    "texture": "goldworks:block/spirit_trapdoor"
+  }
+}

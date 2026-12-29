@@ -1,0 +1,7 @@
+{
+  "name": "item.goldworks.guidebook",
+  "landing_text": "欢迎来到 GoldWorks。这本手册收录了模组全部内容：灵能体系、金币机器、术式武器、精魄与灵灾、地下城，以及与其他模组的联动。左手是钱，右手是灵能——祝你在两个世界都发大财。",
+  "version": "1",
+  "model": "patchouli:book_cyan",
+  "show_toasts": true
+}

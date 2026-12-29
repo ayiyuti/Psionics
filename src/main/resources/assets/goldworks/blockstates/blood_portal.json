@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=x": { "model": "goldworks:block/blood_portal" },
+    "axis=z": { "model": "goldworks:block/blood_portal", "y": 90 }
+  }
+}

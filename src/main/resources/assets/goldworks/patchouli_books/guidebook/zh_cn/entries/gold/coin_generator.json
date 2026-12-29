@@ -1,0 +1,19 @@
+{
+  "name": "金币发电机",
+  "icon": "goldworks:gold_coin_generator",
+  "category": "goldworks:gold",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:gold_coin_generator",
+      "title": "金币发电机",
+      "text": "整个模组的经济核心：投入燃料产出灵能金币。金币燃烧炉则可以把金币当燃料烧掉。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:gold_coin_generator",
+      "title": "合成"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "goldworks:block/spirit_pedestal_dark",
+    "north": "goldworks:block/spirit_bookshelf",
+    "south": "goldworks:block/spirit_bookshelf",
+    "east": "goldworks:block/spirit_bookshelf",
+    "west": "goldworks:block/spirit_bookshelf",
+    "up": "goldworks:block/spirit_pedestal_dark",
+    "down": "goldworks:block/spirit_pedestal_dark"
+  }
+}

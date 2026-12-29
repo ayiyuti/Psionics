@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PP",
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "P": {
+      "item": "goldworks:spirit_planks"
+    }
+  },
+  "result": {
+    "item": "goldworks:spirit_door",
+    "count": 3
+  }
+}

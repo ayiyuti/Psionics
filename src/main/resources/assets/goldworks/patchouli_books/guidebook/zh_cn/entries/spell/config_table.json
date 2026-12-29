@@ -1,0 +1,19 @@
+{
+  "name": "武器配置台",
+  "icon": "goldworks:weapon_config_table",
+  "category": "goldworks:spell",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:weapon_config_table",
+      "title": "武器配置台",
+      "text": "放入术士发射器后：染色口换色（消耗染色罐，四色可选）；弹匣口装填术式弹；插件口换装弹匣/核心插件（不消耗，可降级互换）。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:weapon_config_table",
+      "title": "合成"
+    }
+  ]
+}

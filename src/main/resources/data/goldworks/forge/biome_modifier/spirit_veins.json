@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": ["goldworks:spirit_vein_0", "goldworks:spirit_vein_1", "goldworks:spirit_vein_2"],
+  "step": "underground_ores"
+}

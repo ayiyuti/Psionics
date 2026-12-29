@@ -1,0 +1,7 @@
+{
+  "name": "item.goldworks.guidebook",
+  "landing_text": "Welcome to GoldWorks. This handbook covers everything in the mod: the spirit energy system, coin machines, spell weapons, essences and calamities, the dungeon, and cross-mod integrations. Money in one hand, spirit energy in the other - may you get rich in both worlds.",
+  "version": "1",
+  "model": "patchouli:book_cyan",
+  "show_toasts": true
+}

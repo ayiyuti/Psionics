@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "goldworks:block/spirit_planks",
+    "top": "goldworks:block/spirit_planks",
+    "side": "goldworks:block/spirit_planks"
+  }
+}

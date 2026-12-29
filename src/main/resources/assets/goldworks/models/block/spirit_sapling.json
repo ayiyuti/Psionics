@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "goldworks:block/spirit_sapling"
+  },
+  "render_type": "minecraft:cutout"
+}

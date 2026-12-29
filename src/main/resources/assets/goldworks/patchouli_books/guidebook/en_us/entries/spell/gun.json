@@ -1,0 +1,23 @@
+{
+  "name": "Spell Gun",
+  "icon": "goldworks:spirit_gun",
+  "category": "goldworks:spell",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_gun",
+      "title": "Spell Gun",
+      "text": "Right-click to fire the loaded rounds; right-click with a spell core to load it; sneak-right-click to draw energy from charged slates in your inventory. Use the weapon config table to load rounds, recolor and swap plugins."
+    },
+    {
+      "type": "text",
+      "text": "The creative variant has infinite built-in energy. Charged with a blood slate, the gun runs on blood spirit energy with a forced crimson tint."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_gun",
+      "title": "Crafting"
+    }
+  ]
+}

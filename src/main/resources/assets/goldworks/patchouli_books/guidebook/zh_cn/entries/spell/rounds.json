@@ -1,0 +1,26 @@
+{
+  "name": "术式弹与核心",
+  "icon": "goldworks:spell_round",
+  "category": "goldworks:spell",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_round",
+      "title": "术式弹",
+      "text": "装进术士发射器的弹匣，开火时逐发消耗。编辑台编译的术式弹存着完整的术式图。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_core_bolt",
+      "title": "术式核心",
+      "text": "四种现成核心：灵能弹（6 点魔法伤害+击退）、灼烧弹（点燃 5 秒）、治愈弹（回复 6 点生命）、跃迁弹（把射手传送到命中点）。手持核心右键灵能枪装载。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:transcription_slate",
+      "title": "抄录石板",
+      "text": "与空术式弹合成出编译好的术式弹，石板不消耗。"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "dynamictrees:item/branch",
+  "textures": { "bark": "goldworks:block/spirit_log", "rings": "goldworks:block/spirit_log_top" }
+}

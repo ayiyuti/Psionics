@@ -1,0 +1,28 @@
+{
+  "name": "术法编辑台与片段",
+  "icon": "goldworks:spell_editing_table",
+  "category": "goldworks:spell",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_editing_table",
+      "title": "术法编辑台",
+      "text": "片段架放术式片段，画布上摆放连线，点编译产出自定义术式弹。编译消耗 1 空术式弹 + 每个效果 1 份灵能粉。"
+    },
+    {
+      "type": "text",
+      "text": "片段分三类：效果片段（灵能弹、灼烧、治愈、跃迁、落雷、浮空、灵盾、缠绕、灵能球）真正生效；修饰符片段（增幅、范围、穿透、分裂、双唱、延续、节流、迅捷）强化相邻的效果；参数片段（选择符、向量）贴在效果的进参面上，改变作用对象或位置。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spell_editing_table",
+      "title": "合成"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:blank_spell_round",
+      "title": "合成"
+    }
+  ]
+}

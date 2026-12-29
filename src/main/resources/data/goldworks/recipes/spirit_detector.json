@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["GCG", "CSC", "IRI"],
+  "key": {
+    "G": { "item": "goldworks:spirit_gold_ingot" },
+    "C": { "item": "goldworks:gold_coin" },
+    "S": { "item": "minecraft:stick" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": { "item": "goldworks:spirit_detector", "count": 1 }
+}

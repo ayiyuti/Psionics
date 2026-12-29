@@ -1,0 +1,19 @@
+{
+  "name": "Coin Generator",
+  "icon": "goldworks:gold_coin_generator",
+  "category": "goldworks:gold",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:gold_coin_generator",
+      "title": "Coin Generator",
+      "text": "The economic heart of the mod: feed it fuel and it produces spirit gold coins. The coin furnace burns coins as fuel."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:gold_coin_generator",
+      "title": "Crafting"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=x": { "model": "goldworks:block/spirit_portal" },
+    "axis=z": { "model": "goldworks:block/spirit_portal", "y": 90 }
+  }
+}

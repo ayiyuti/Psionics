@@ -1,0 +1,30 @@
+{
+  "name": "铸造与融化",
+  "icon": "goldworks:gold_coin_mint",
+  "category": "goldworks:gold",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:gold_coin_mint",
+      "title": "硬币铸造机",
+      "text": "模板格放硬币模板铸出金币，放锭模板铸出灵能金锭——模板不消耗。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:gold_coin_melter",
+      "title": "硬币融化机",
+      "text": "把金币融成液态钱币，用流体管道、储罐和桶运输。金币的铸造与融化构成完整循环。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:gold_coin_mint",
+      "title": "合成"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:gold_coin_melter",
+      "title": "合成"
+    }
+  ]
+}

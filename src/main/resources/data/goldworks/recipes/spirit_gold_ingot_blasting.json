@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": { "item": "goldworks:raw_spirit_gold" },
+  "result": "goldworks:spirit_gold_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}

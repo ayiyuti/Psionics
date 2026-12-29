@@ -1,0 +1,8 @@
+{
+  "type": "goldworks:blood_forest_dim",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": { "type": "minecraft:fixed", "biome": "goldworks:blood_spirit_forest" }
+  }
+}

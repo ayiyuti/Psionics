@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P  ",
+    "PP ",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "goldworks:blood_planks"
+    }
+  },
+  "result": {
+    "item": "goldworks:blood_stairs",
+    "count": 4
+  }
+}

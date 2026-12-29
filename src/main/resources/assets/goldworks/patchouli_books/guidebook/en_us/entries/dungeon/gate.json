@@ -1,0 +1,25 @@
+{
+  "name": "Dungeon Gate & Compass",
+  "icon": "goldworks:dungeon_compass",
+  "category": "goldworks:dungeon",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:dungeon_gate",
+      "title": "Dungeon Gate",
+      "text": "Step on a dungeon gate to teleport to the dungeon dimension's entrance hall; step again to return to your recorded surface position. The dungeon is currently closed - stepping on it only shows a notice."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:dungeon_compass",
+      "title": "Dungeon Compass",
+      "text": "Right-click to show the nearest dungeon shaft's coordinates and distance. Crafted from 4 gold ingots and a compass."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:dungeon_compass",
+      "title": "Crafting"
+    }
+  ]
+}

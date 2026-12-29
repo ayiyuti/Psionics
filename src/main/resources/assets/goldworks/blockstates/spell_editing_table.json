@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "goldworks:block/spell_editing_table"
+    }
+  }
+}

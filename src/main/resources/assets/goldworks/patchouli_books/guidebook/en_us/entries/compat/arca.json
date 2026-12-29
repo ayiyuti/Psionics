@@ -1,0 +1,19 @@
+{
+  "name": "Spirit Arca",
+  "icon": "goldworks:spirit_arca",
+  "category": "goldworks:compat",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_arca",
+      "title": "Spirit Arca",
+      "text": "A budget soul arca tied to Goety: binds its owner on placement and activates their soul network, without revival. Stores 50000 soul energy, chargeable by the aggregator or spirit balls; the owner right-clicks to bank it and passively draws it when nearby. (Requires Goety)"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_arca",
+      "title": "Crafting"
+    }
+  ]
+}

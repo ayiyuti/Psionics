@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "abundance=0": { "model": "goldworks:block/spirit_vein_0" },
+    "abundance=1": { "model": "goldworks:block/spirit_vein_1" },
+    "abundance=2": { "model": "goldworks:block/spirit_vein_2" }
+  }
+}

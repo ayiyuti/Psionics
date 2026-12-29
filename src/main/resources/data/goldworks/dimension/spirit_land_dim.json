@@ -1,0 +1,8 @@
+{
+  "type": "goldworks:spirit_land_dim",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": { "type": "minecraft:fixed", "biome": "goldworks:spirit_land" }
+  }
+}

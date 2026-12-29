@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IGI",
+  "GXG",
+  "IGI"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "G": {
+   "item": "goldworks:spirit_gold_ingot"
+  },
+  "X": {
+   "item": "minecraft:barrel"
+  }
+ },
+ "result": {
+  "item": "goldworks:storage_drawer",
+  "count": 2
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "goldworks:block/spirit_vein_1",
+  "overrides": [
+    {
+      "predicate": { "custom_model_data": 1 },
+      "model": "goldworks:block/spirit_vein_0"
+    },
+    {
+      "predicate": { "custom_model_data": 2 },
+      "model": "goldworks:block/spirit_vein_2"
+    }
+  ]
+}

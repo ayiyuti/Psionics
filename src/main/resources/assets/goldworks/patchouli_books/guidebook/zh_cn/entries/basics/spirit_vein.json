@@ -1,0 +1,23 @@
+{
+  "name": "灵脉与探测器",
+  "icon": "goldworks:spirit_lens",
+  "category": "goldworks:basics",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "text",
+      "text": "灵脉是埋在地下的含灵矿脉，含量分贫瘠、普通、充盈三档。想找到它们，先做一台灵脉探测器。"
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_detector",
+      "title": "灵脉探测器",
+      "text": "手持探测器右键，即可测出当前区块的灵脉含量。含量越高，能开采的灵能资源越多。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_detector",
+      "title": "合成"
+    }
+  ]
+}

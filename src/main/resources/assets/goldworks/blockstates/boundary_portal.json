@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "axis=x": { "model": "goldworks:block/boundary_portal" },
+    "axis=z": { "model": "goldworks:block/boundary_portal", "y": 90 }
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "goldworks:block/storage_drawer_north"
+  },
+  "facing=south": {
+   "model": "goldworks:block/storage_drawer_south"
+  },
+  "facing=east": {
+   "model": "goldworks:block/storage_drawer_east"
+  },
+  "facing=west": {
+   "model": "goldworks:block/storage_drawer_west"
+  }
+ }
+}

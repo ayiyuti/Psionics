@@ -1,0 +1,28 @@
+{
+  "name": "采集核心与泉源",
+  "icon": "goldworks:spirit_harvester_core",
+  "category": "goldworks:basics",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_harvester_core",
+      "title": "灵脉采集核心",
+      "text": "灵脉采集核心放在灵脉或涌泉附近，会持续产出灵能金原石——这是灵能体系的起点。"
+    },
+    {
+      "type": "text",
+      "text": "灵脉注入石板用灵能权杖绑定 8 格内的灵能台座后，消耗台座石板灵能，把下方 3x3 的充盈灵脉或同种矿石转化为涌泉原胚。涌泉原胚放在灵能扩散核心下方 3x3x1 范围内，会慢慢演化成涌泉。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_harvester_core",
+      "title": "合成"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_injector",
+      "title": "合成"
+    }
+  ]
+}

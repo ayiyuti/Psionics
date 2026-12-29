@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["III", "IMI", "III"],
+  "key": {
+    "I": { "item": "goldworks:spirit_gold_ingot" },
+    "M": { "item": "minecraft:lapis_lazuli" }
+  },
+  "result": { "item": "goldworks:fortune_module", "count": 1 }
+}

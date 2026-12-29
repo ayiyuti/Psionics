@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "CAC",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "goldworks:gold_coin"
+    },
+    "A": {
+      "item": "goldworks:ash"
+    }
+  },
+  "result": {
+    "item": "goldworks:poverty_ring"
+  }
+}

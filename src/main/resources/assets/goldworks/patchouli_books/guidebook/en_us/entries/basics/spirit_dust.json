@@ -1,0 +1,27 @@
+{
+  "name": "Spirit Processing",
+  "icon": "goldworks:spirit_crusher",
+  "category": "goldworks:basics",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Grind raw spirit gold into spirit dust with the spirit crusher. Combine 2 raw spirit gold with 1 spirit catalyst in the spirit catalyzer to get 2 purified raw spirit gold, then smelt it into spirit gold ingots. The spirit restorer can turn products back into raw ore."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_crusher",
+      "title": "Crafting"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_catalyzer",
+      "title": "Crafting"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_restorer",
+      "title": "Crafting"
+    }
+  ]
+}

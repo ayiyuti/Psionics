@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "lit=false,facing=north": { "model": "goldworks:block/spirit_solidifier" },
+    "lit=false,facing=east": { "model": "goldworks:block/spirit_solidifier", "y": 90 },
+    "lit=false,facing=south": { "model": "goldworks:block/spirit_solidifier", "y": 180 },
+    "lit=false,facing=west": { "model": "goldworks:block/spirit_solidifier", "y": 270 },
+    "lit=true,facing=north": { "model": "goldworks:block/spirit_solidifier_on" },
+    "lit=true,facing=east": { "model": "goldworks:block/spirit_solidifier_on", "y": 90 },
+    "lit=true,facing=south": { "model": "goldworks:block/spirit_solidifier_on", "y": 180 },
+    "lit=true,facing=west": { "model": "goldworks:block/spirit_solidifier_on", "y": 270 }
+  }
+}

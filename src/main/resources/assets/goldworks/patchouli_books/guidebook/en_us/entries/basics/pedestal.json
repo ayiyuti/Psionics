@@ -1,0 +1,36 @@
+{
+  "name": "Diffuser, Pedestal & Slate",
+  "icon": "goldworks:spirit_pedestal",
+  "category": "goldworks:basics",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_diffuser_core",
+      "title": "Spirit Diffuser Core",
+      "text": "Feed it spirit dust and it keeps diffusing energy, raising ambient spirit within 24 blocks. Spent dust piles up as ash - sneak and right-click with an empty hand to collect."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_pedestal",
+      "title": "Spirit Pedestal",
+      "text": "Place a spirit slate on it to charge. Right-click with other items to display them, empty hand to take back. A redstone signal or a wand right-click spends slate energy to boost ambient spirit, breaking past 100."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_slate",
+      "title": "Spirit Slate",
+      "text": "Charge it on a spirit pedestal; charging speed depends on ambient energy. A charged slate is consumed when the pedestal boosts spirit, raising the area's energy."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_pedestal",
+      "title": "Crafting"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_diffuser_core",
+      "title": "Crafting"
+    }
+  ]
+}

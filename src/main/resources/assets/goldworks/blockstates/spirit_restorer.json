@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "lit=false,facing=north": {
+      "model": "goldworks:block/spirit_restorer"
+    },
+    "lit=false,facing=east": {
+      "model": "goldworks:block/spirit_restorer",
+      "y": 90
+    },
+    "lit=false,facing=south": {
+      "model": "goldworks:block/spirit_restorer",
+      "y": 180
+    },
+    "lit=false,facing=west": {
+      "model": "goldworks:block/spirit_restorer",
+      "y": 270
+    },
+    "lit=true,facing=north": {
+      "model": "goldworks:block/spirit_restorer_on"
+    },
+    "lit=true,facing=east": {
+      "model": "goldworks:block/spirit_restorer_on",
+      "y": 90
+    },
+    "lit=true,facing=south": {
+      "model": "goldworks:block/spirit_restorer_on",
+      "y": 180
+    },
+    "lit=true,facing=west": {
+      "model": "goldworks:block/spirit_restorer_on",
+      "y": 270
+    }
+  }
+}

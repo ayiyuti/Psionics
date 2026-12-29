@@ -1,0 +1,23 @@
+{
+  "name": "精魄弹匣",
+  "icon": "goldworks:essence_magazine",
+  "category": "goldworks:calamity",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:essence_magazine",
+      "title": "精魄弹匣",
+      "text": "副手持精魄弹匣并使用灵能枪即可装填：接下来 8 发术式弹伤害翻倍，装填后弹匣消失。"
+    },
+    {
+      "type": "text",
+      "text": "对付灵纹守卫这类硬骨头，先装一个弹匣再开火，火力直接翻番。弹匣不可叠加，一次只能装一个。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:essence_magazine",
+      "title": "合成"
+    }
+  ]
+}

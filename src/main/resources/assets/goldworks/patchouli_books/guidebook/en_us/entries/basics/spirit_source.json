@@ -1,0 +1,28 @@
+{
+  "name": "Harvesting & Springs",
+  "icon": "goldworks:spirit_harvester_core",
+  "category": "goldworks:basics",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_harvester_core",
+      "title": "Spirit Harvester Core",
+      "text": "Place a spirit harvester core near spirit veins or springs to continuously produce raw spirit gold - the starting point of the whole spirit system."
+    },
+    {
+      "type": "text",
+      "text": "Bind a spirit injector to a spirit pedestal within 8 blocks using the spirit wand. It spends the pedestal's slate energy to convert the 3x3 rich spirit veins (or matching ores) below into spring embryos. An embryo placed within 3x3x1 below a spirit diffuser core slowly grows into a spring."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_harvester_core",
+      "title": "Crafting"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_injector",
+      "title": "Crafting"
+    }
+  ]
+}

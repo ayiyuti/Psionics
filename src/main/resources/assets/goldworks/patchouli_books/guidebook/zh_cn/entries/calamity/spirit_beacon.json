@@ -1,0 +1,23 @@
+{
+  "name": "灵能信标",
+  "icon": "goldworks:spirit_beacon",
+  "category": "goldworks:calamity",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_beacon",
+      "title": "灵能信标",
+      "text": "手持精魄右键补充燃料：普通精魄烧 5 分钟，灵灾精魄烧 15 分钟，最多存 50 分钟。运转时每 2 秒为周围 16 格内的玩家恢复生命并赋予急迫，粒子光柱清晰可见。空手右键查看剩余时间。"
+    },
+    {
+      "type": "text",
+      "text": "把精魄花在刀刃上——下矿、探洞、打灵灾之前，在家门口立一座灵能信标，回血加速两不误。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_beacon",
+      "title": "合成"
+    }
+  ]
+}

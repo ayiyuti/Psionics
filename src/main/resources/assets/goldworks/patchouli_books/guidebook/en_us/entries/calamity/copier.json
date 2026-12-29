@@ -1,0 +1,23 @@
+{
+  "name": "Essence Copier",
+  "icon": "goldworks:essence_copier",
+  "category": "goldworks:calamity",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:essence_copier",
+      "title": "Essence Copier",
+      "text": "Right-click with an essence to set the template. Hit it with spirit-ball spell rounds to charge: +100 energy per hit, and at 800 it produces a copy of the essence - the template stays for more copies. Empty-hand to check progress, sneak-empty-hand to retrieve the template."
+    },
+    {
+      "type": "text",
+      "text": "During a spirit calamity the ambient energy grows restless and charging speed doubles - copy essences during a calamity for twice the result."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:essence_copier",
+      "title": "Crafting"
+    }
+  ]
+}

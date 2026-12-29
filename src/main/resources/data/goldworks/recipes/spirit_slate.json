@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["DSD"],
+  "key": {
+    "D": { "item": "goldworks:spirit_dust" },
+    "S": { "item": "minecraft:smooth_stone" }
+  },
+  "result": { "item": "goldworks:spirit_slate", "count": 2 }
+}

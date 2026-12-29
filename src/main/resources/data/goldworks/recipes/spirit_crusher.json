@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "RFR",
+    "IPI"
+  ],
+  "key": {
+    "I": {
+      "item": "goldworks:spirit_gold_ingot"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "F": {
+      "item": "goldworks:machine_frame"
+    }
+  },
+  "result": {
+    "item": "goldworks:spirit_crusher",
+    "count": 1
+  }
+}

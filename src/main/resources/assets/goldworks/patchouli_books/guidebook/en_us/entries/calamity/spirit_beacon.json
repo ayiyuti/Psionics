@@ -1,0 +1,23 @@
+{
+  "name": "Spirit Beacon",
+  "icon": "goldworks:spirit_beacon",
+  "category": "goldworks:calamity",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_beacon",
+      "title": "Spirit Beacon",
+      "text": "Right-click with an essence in hand to refuel: regular essence burns for 5 minutes, Calamity Essence for 15, storing up to 50 minutes. While running, it heals players within 16 blocks and grants Haste every 2 seconds, with a visible particle beam. Right-click with an empty hand to check the remaining time."
+    },
+    {
+      "type": "text",
+      "text": "Spend your essences where they count - plant a spirit beacon by your door before mining, caving, or hunting a calamity, and enjoy both regeneration and haste."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_beacon",
+      "title": "Crafting"
+    }
+  ]
+}

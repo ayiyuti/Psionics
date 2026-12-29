@@ -1,0 +1,19 @@
+{
+  "name": "Weapon Config Table",
+  "icon": "goldworks:weapon_config_table",
+  "category": "goldworks:spell",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:weapon_config_table",
+      "title": "Weapon Config Table",
+      "text": "Insert a spell gun: the dye port recolors it (consumes a colorizer, four colors); the magazine port loads spell rounds; the plugin port swaps magazine/core plugins (never consumed, downgrades allowed)."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:weapon_config_table",
+      "title": "Crafting"
+    }
+  ]
+}

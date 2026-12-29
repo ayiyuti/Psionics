@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "goldworks:block/spell_relay_multi" },
+    "facing=south": { "model": "goldworks:block/spell_relay_multi", "y": 180 },
+    "facing=west": { "model": "goldworks:block/spell_relay_multi", "y": 270 },
+    "facing=east": { "model": "goldworks:block/spell_relay_multi", "y": 90 },
+    "facing=up": { "model": "goldworks:block/spell_relay_multi", "x": -90 },
+    "facing=down": { "model": "goldworks:block/spell_relay_multi", "x": 90 }
+  }
+}

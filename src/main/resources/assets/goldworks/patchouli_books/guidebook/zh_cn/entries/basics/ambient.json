@@ -1,0 +1,23 @@
+{
+  "name": "透镜与环境灵能",
+  "icon": "goldworks:spirit_lens",
+  "category": "goldworks:basics",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_lens",
+      "title": "灵能透镜",
+      "text": "手持灵能透镜，能看见周围环境的含灵能量。灵能有浓有淡，分贫瘠、稀薄、平和、浓郁、充盈五档——先看见它，才能引导它。"
+    },
+    {
+      "type": "text",
+      "text": "环境灵能影响台座充能速度等机制。想提升一片区域的灵能，可以用灵能扩散核心或台座充能。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_lens",
+      "title": "合成"
+    }
+  ]
+}

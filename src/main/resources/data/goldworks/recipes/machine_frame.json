@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["SIS", "IGI", "SIS"],
+  "key": {
+    "S": { "item": "minecraft:stone" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "G": { "item": "goldworks:spirit_gold_ingot" }
+  },
+  "result": { "item": "goldworks:machine_frame", "count": 9 }
+}

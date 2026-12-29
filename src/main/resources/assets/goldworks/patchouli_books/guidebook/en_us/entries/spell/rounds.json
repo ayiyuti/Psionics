@@ -1,0 +1,26 @@
+{
+  "name": "Rounds & Cores",
+  "icon": "goldworks:spell_round",
+  "category": "goldworks:spell",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_round",
+      "title": "Spell Round",
+      "text": "Loaded into the spell gun's magazine and consumed shot by shot. Compiled rounds carry a full spell graph."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:spell_core_bolt",
+      "title": "Spell Cores",
+      "text": "Four ready-made cores: bolt (6 magic damage + knockback), burn (ignite 5s), heal (restore 6 HP) and blink (teleport the shooter to the impact point). Right-click the gun with a core to load it."
+    },
+    {
+      "type": "spotlight",
+      "item": "goldworks:transcription_slate",
+      "title": "Transcription Slate",
+      "text": "Combine with a blank spell round to produce a compiled round; the slate is not consumed."
+    }
+  ]
+}

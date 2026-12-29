@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B",
+    "B"
+  ],
+  "key": {
+    "B": {
+      "item": "goldworks:spirit_stone_bricks"
+    }
+  },
+  "result": {
+    "item": "goldworks:chiseled_spirit_stone",
+    "count": 1
+  }
+}

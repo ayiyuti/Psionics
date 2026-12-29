@@ -1,0 +1,16 @@
+{
+  "name": "Spirit Calamity",
+  "icon": "goldworks:spirit_lens",
+  "category": "goldworks:calamity",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "text",
+      "text": "Every 2 in-game days in the Overworld, spirit energy grows restless at a spot 96-160 blocks from a random player, lasting 10 minutes. Its start and end are broadcast to everyone."
+    },
+    {
+      "type": "text",
+      "text": "Spirit mobs spawn periodically during a calamity and the air fills with motes - the essence copier charges twice as fast. Calamity mobs always drop Calamity Essence, a premium fuel for the spirit beacon. Brave players hunt mobs for essences; cautious ones stay home and copy."
+    }
+  ]
+}

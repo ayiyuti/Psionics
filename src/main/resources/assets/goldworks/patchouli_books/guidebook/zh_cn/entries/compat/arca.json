@@ -1,0 +1,19 @@
+{
+  "name": "灵能方舟",
+  "icon": "goldworks:spirit_arca",
+  "category": "goldworks:compat",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_arca",
+      "title": "灵能方舟",
+      "text": "与诡厄巫法联动的灵魂方舟（便宜版）：放置时绑定拥有者并激活其灵魂网络，没有复活功能。灵魂能量 50000：灵能汇聚器/灵能球可充能；拥有者右键转入自身灵魂网络，靠近时缓慢供给。（需安装诡厄巫法）"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_arca",
+      "title": "合成"
+    }
+  ]
+}

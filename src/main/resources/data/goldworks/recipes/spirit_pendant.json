@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["RGR", "SGS", " L "],
+  "key": {
+    "R": { "item": "goldworks:raw_spirit_gold" },
+    "G": { "item": "goldworks:gold_coin" },
+    "S": { "item": "minecraft:string" },
+    "L": { "item": "minecraft:gold_ingot" }
+  },
+  "result": { "item": "goldworks:spirit_pendant", "count": 1 }
+}

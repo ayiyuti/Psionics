@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "goldworks:item/spirit_colorizer_gold"
+  }
+}

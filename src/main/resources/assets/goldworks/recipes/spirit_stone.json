@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DS",
+    "SD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:deepslate"
+    },
+    "S": {
+      "item": "goldworks:spirit_dust"
+    }
+  },
+  "result": {
+    "item": "goldworks:spirit_stone",
+    "count": 4
+  }
+}

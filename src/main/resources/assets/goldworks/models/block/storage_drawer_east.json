@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "goldworks:block/storage_drawer",
+    "south": "goldworks:block/storage_drawer",
+    "east": "goldworks:block/storage_drawer_front",
+    "west": "goldworks:block/storage_drawer",
+    "up": "goldworks:block/storage_drawer",
+    "down": "goldworks:block/storage_drawer"
+  }
+}

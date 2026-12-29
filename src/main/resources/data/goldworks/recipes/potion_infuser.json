@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["IGI", "GBG", "WPW"],
+  "key": {
+    "I": { "item": "goldworks:spirit_gold_ingot" },
+    "G": { "item": "goldworks:spirit_dust" },
+    "B": { "item": "minecraft:glass_bottle" },
+    "P": { "item": "goldworks:spirit_planks" }
+  },
+  "result": { "item": "goldworks:potion_infuser", "count": 1 }
+}

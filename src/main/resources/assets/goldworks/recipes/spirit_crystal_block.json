@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    },
+    {
+      "item": "goldworks:spirit_dust"
+    }
+  ],
+  "result": {
+    "item": "goldworks:spirit_crystal_block",
+    "count": 1
+  }
+}

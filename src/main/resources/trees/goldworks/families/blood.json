@@ -1,0 +1,11 @@
+{
+  "common_leaves": "goldworks:blood",
+  "common_species": "goldworks:blood",
+  "primitive_log": "goldworks:blood_log",
+  "primitive_stripped_log": "goldworks:blood_log_stripped",
+  "max_branch_radius": 8,
+  "texture_overrides": {
+    "stripped_branch": "goldworks:block/stripped_blood_log",
+    "stripped_branch_top": "goldworks:block/stripped_blood_log_top"
+  }
+}

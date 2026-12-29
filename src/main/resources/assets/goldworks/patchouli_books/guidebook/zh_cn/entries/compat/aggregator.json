@@ -1,0 +1,23 @@
+{
+  "name": "灵能汇聚器",
+  "icon": "goldworks:spirit_aggregator",
+  "category": "goldworks:compat",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:spirit_aggregator",
+      "title": "灵能汇聚器",
+      "text": "带灵能球属性的术式打中它时，把灵能按 1:10 转成魔法装置的能量——旁边是魔力盆（植物魔法）就充魔力，魔源罐（新生魔艺）就充魔源。"
+    },
+    {
+      "type": "text",
+      "text": "溢出接力：紧贴的装置满了，剩余的顺着连在一起的存储网络由近到远继续传递——一排魔源罐挨着放，第一个满了自动灌第二个。"
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:spirit_aggregator",
+      "title": "合成"
+    }
+  ]
+}

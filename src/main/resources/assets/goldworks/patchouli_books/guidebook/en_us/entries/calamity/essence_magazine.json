@@ -1,0 +1,23 @@
+{
+  "name": "Essence Magazine",
+  "icon": "goldworks:essence_magazine",
+  "category": "goldworks:calamity",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "goldworks:essence_magazine",
+      "title": "Essence Magazine",
+      "text": "Hold an Essence Magazine in your offhand and use the spirit gun to load it: your next 8 spell rounds deal double damage, and the magazine is consumed on loading."
+    },
+    {
+      "type": "text",
+      "text": "Facing tough foes like spirit wardens? Load a magazine first and double your firepower. Magazines do not stack - only one can be loaded at a time."
+    },
+    {
+      "type": "crafting",
+      "recipe": "goldworks:essence_magazine",
+      "title": "Crafting"
+    }
+  ]
+}

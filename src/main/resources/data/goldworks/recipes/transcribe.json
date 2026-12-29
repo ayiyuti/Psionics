@@ -1,0 +1,15 @@
+{
+  "type": "goldworks:transcribe",
+  "ingredients": [
+    {
+      "item": "goldworks:transcription_slate"
+    },
+    {
+      "item": "goldworks:blank_spell_round"
+    }
+  ],
+  "result": {
+    "item": "goldworks:spell_round",
+    "count": 1
+  }
+}

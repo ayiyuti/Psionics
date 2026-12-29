@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "PFP",
+    "IGI"
+  ],
+  "key": {
+    "I": {
+      "item": "goldworks:spirit_gold_ingot"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "F": {
+      "item": "goldworks:machine_frame"
+    }
+  },
+  "result": {
+    "item": "goldworks:spirit_solidifier",
+    "count": 1
+  }
+}
